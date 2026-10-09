@@ -3,107 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Expériences professionnelles</title>
+    <title>Expériences en formation</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
         <h1>RANC Maxence - Étudiant BTS Services Informatiques aux Organisations</h1>
-        
         <nav id="menu">
             <ul>
                 <li><a href="index.html">À propos</a></li>
                 <li><a href="formation.html">Formation</a></li>
-                <li><a href="experience.html" class="active">Expériences professionnelles</a></li>
+                <li class="dropdown">
+                    <a href="experience.html" class="active">Expériences professionnelles ▾</a>
+                    <ul class="dropdown-menu">
+                        <li class="has-submenu">
+                            <a href="experience.html">En formation ▸</a>
+                            <ul class="submenu">
+                                <li><a href="experience.html#alternance-axis">Alternance Axis Solutions</a></li>
+                                <li><a href="experience.html#stage-and3000">Stage AND3000</a></li>
+                                <li><a href="experience.html#stage-3eme">Stage de 3ème</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <a href="experience-hors.html">Hors formation ▸</a>
+                            <ul class="submenu">
+                                <li><a href="experience-hors.html#preparateur-commandes">Préparateur de commandes</a></li>
+                                <li><a href="experience-hors.html#agriculture">Agriculture</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
                 <li><a href="competences.html">Compétences</a></li>
                 <li class="dropdown">
-                <a href="projets.html">Projets ▾</a>
-                <ul class="dropdown-menu">
-                    <li class="has-submenu">
-                        <a href="#">1ère année BTS ▸</a>
-                        <ul class="submenu">
-                            <li><a href="projets.html#mission-cv">CV / Entretien</a></li>
-                            <li><a href="projets.html#mission-site">Site web vitrine</a></li>
-                            <li><a href="projets.html#mission-ao-pc">Appel d'offres PC</a></li>
-                            <li><a href="projets.html#mission-cablage">Câblage réseau</a></li>
-                            <li><a href="projets.html#mission-p2p">Réseau poste à poste</a></li>
-                            <li><a href="projets.html#mission-yumi">YUMI – Clé multiboot</a></li>
-                            <li><a href="projets.html#mission-brocker">Refonte Brocker'Info</a></li>
-                        </ul>
-                    </li>
-                    <li class="has-submenu">
-                        <a href="#">2ème année BTS ▸</a>
-                        <ul class="submenu">
-                            <li class="dropdown-empty">Aucun projet pour le moment</li>
-                        </ul>
-                    </li>
-                </ul>
-            </li>
+                    <a href="projets.html">Projets ▾</a>
+                    <ul class="dropdown-menu">
+                        <li class="has-submenu">
+                            <a href="projets.html">1ère année BTS ▸</a>
+                            <ul class="submenu">
+                                <li><a href="projets.html#mission-cv">CV / Entretien</a></li>
+                                <li><a href="projets.html#mission-site">Site web vitrine</a></li>
+                                <li><a href="projets.html#mission-ao-pc">Appel d'offres PC</a></li>
+                                <li><a href="projets.html#mission-cablage">Câblage réseau</a></li>
+                                <li><a href="projets.html#mission-p2p">Réseau poste à poste</a></li>
+                                <li><a href="projets.html#mission-yumi">YUMI – Clé multiboot</a></li>
+                                <li><a href="projets.html#mission-brocker">Refonte Brocker'Info</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <a href="projets-annee2.html">2ème année BTS ▸</a>
+                            <ul class="submenu">
+                                <li><a href="projets-annee2.html#tp-admin-windows">Administration Windows</a></li>
+                                <li><a href="projets-annee2.html#tp-travail-collaboratif">Travail collaboratif</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
                 <li><a href="divers.html">Divers</a></li>
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
-        
     </header>
+
     <section id="experience-professionnelles">
-        <h2>Expériences professionnelles</h2>
-<div class="Usine">
-        <h3>Préparateur de commandes :</h3>
-  
+        <h2>Expériences en formation</h2>
+
+        <!-- Alternance Axis Solutions (en cours) -->
+        <div class="Usine" id="alternance-axis">
+          <h3>Alternance - Axis Solutions :</h3>
+          <p>
+            <b>Entreprise : Axis Solutions (ESN) – Creuzier-le-Vieux (03), près de Vichy | Depuis septembre 2026 (en cours)</b>
+          </p>
+          <p>
+            <i>Contenu à compléter au fur et à mesure des missions réalisées durant l'alternance.</i>
+          </p>
+        </div>
+
+        <!-- Stage AND3000 -->
+        <div class="Usine" id="stage-and3000">
+          <h3>Stage - AND3000 :</h3>
+
           <div class="usine-contenu">
-            <img src="outil-parfait-usine.jpg" alt="Usine L'Outil Parfait">
-  
             <div>
               <p>
-                <b>Entreprise : L'OUTIL PARFAIT – La Monnerie-le-Montel (63) | 2023, 2024, 2025</b>
+                <b>Entreprise : AND3000 – Gannat (03) | Stage de 1ère année de BTS SIO</b>
               </p>
-  
               <p>
-                Pendant cette mission, ma responsabilité consistait à préparer les commandes de l'entreprise.
-                Lorsqu'une commande était reçue de la part d'un particulier ou d'un magasin, j'étais chargé
-                de récupérer les articles nécessaires dans les rayons correspondants.
-                <br><br>
-                Cette expérience m'a permis de renforcer ma réactivité en milieu professionnel et
-                d'améliorer ma collaboration avec les autres membres de mon secteur.
+                Durant ce stage effectué dans le cadre de ma première année de BTS SIO, j'ai intégré l'équipe technique d'AND3000, prestataire de services informatiques implanté à Gannat, dans l'Allier. Cette immersion en entreprise m'a permis de découvrir le quotidien d'un technicien support et de mettre en pratique les compétences acquises en cours.
+              </p>
+              <p>
+                Au cours de cette période, j'ai pu participer à différentes missions techniques :
+              </p>
+              <ul>
+                <li>Support utilisateur et résolution d'incidents matériels et logiciels</li>
+                <li>Préparation, configuration et déploiement de postes de travail</li>
+                <li>Installation et configuration en client-serveur du logiciel de gestion EBP</li>
+                <li>Interventions sur les équipements réseau (switchs, routeurs, câblage)</li>
+                <li>Déploiement et configuration de phpIPAM pour la gestion des adresses IP</li>
+                <li>Découverte de l'administration d'annuaires (Active Directory) et de la gestion des accès</li>
+                <li>Rédaction de documentation technique liée aux interventions réalisées</li>
+              </ul>
+              <p>
+                Cette expérience m'a permis de confirmer mon intérêt pour le domaine de l'infrastructure et des systèmes, tout en développant mon autonomie, ma rigueur et ma capacité à échanger avec les utilisateurs finaux comme avec les membres de l'équipe technique.
               </p>
             </div>
+
+            <img src="and3000.png" alt="AND3000 - Gannat">
           </div>
         </div>
 
-<div class="Usine">
-          <h3>Agriculture : </h3>
-            <ul><p>
-              <b>Entreprise : EARL PERISSEL – Luzillat (63) | 2020, 2021, 2022</b>
-            </p>
-            <p>
-              Durant les mois de juillet sur trois années consécutives, j'ai eu l'opportunité de travailler au sein de cette entreprise. J'ai pu réaliser plusieurs tâches, telles que :          </p>
-            <ul>
-              <li>
-              Épuration des maïs   
-              </li>
-              <li>
-              Castration des maïs 
-              </li>
-            </ul>
-            <p>
-              Ce travail m'a enseigné l'importance de la responsabilité. En effet, la cohésion de groupe est cruciale, car le retard d'une personne dans le travail peut affecter l'ensemble de l'équipe. J'ai acquis la capacité de travailler en équipe pour assurer la progression efficace du travail et garantir une récolte de qualité pour l'entreprise.          </p>
-            </ul>
-       </div>
+        <!-- Stage de 3ème (le plus ancien) -->
+        <div class="Usine" id="stage-3eme">
+          <h3>Stage de 3ème :</h3>
+          <p>
+            <b>LIMOS (Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes) – Clermont-Ferrand (63)</b>
+          </p>
+          <p>
+            Pendant ce stage, j'ai pu découvrir le monde de la programmation aux côtés d'un doctorant en mathématiques spécialisé dans la sécurité, plus précisément celle de WhatsApp. Au cours de cette expérience, j'ai eu l'opportunité de plonger dans le domaine de l'intelligence artificielle, en découvrant divers algorithmes et leur fonctionnement appliqué à l'IA. De plus, j'ai pu coder un mini-jeu vidéo et tester plusieurs types de code, y compris une reproduction graphique d'une maison.
+          </p>
+        </div>
 
-<div class="Usine">
-          <h3>Stage de 3ème : </h3>
-            <ul><p>
-              <b>LIMOS (Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes) – Clermont-Ferrand (63)</b>
-            </p>
-            <p>
-  
-              Pendant ce stage, j'ai pu découvrir le monde de la programmation aux côtés d'un doctorant en mathématiques spécialisé dans la sécurité, plus précisément celle de WhatsApp. Au cours de cette expérience, j'ai eu l'opportunité de plonger dans le domaine de l'intelligence artificielle, en découvrant divers algorithmes et leur fonctionnement appliqué à l'IA. De plus, j'ai pu coder un mini-jeu vidéo et tester plusieurs types de code, y compris une reproduction graphique d'une maison.          </p>
-          </ul>
-       </div>
-</section>
-  
-  
-
-  
+    </section>
+</body>
+</html>
