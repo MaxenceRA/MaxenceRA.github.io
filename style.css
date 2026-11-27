@@ -668,3 +668,43 @@ footer {
   .image3 { width: 100%; max-width: 100%; }
   .card-right { width: 100%; }
 }
+
+
+/* =============================================
+   PROJETS – Tags de compétences
+   ============================================= */
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag {
+  display: inline-block;
+  background: rgba(15,113,115,0.1);
+  color: var(--accent);
+  border: 1px solid rgba(15,113,115,0.3);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+.points-negatifs ul, .points-positifs ul { margin-top: 6px; }
+
+
+/* =============================================
+   EXPÉRIENCES – Missions d'alternance
+   ============================================= */
+.mission-titre {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.98rem;
+  color: var(--dark2);
+  margin: 1.4em 0 0.5em;
+  padding-top: 0.9em;
+  border-top: 1px solid var(--border);
+}
+.Usine ul { margin-bottom: 0.6em; }
+.Usine ul li { font-size: 0.95rem; margin-bottom: 0.25em; }
+.preuves {
+  font-size: 0.88rem;
+  color: var(--text-light);
+  font-style: italic;
+}
