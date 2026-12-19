@@ -3,13 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>À propos de moi</title>
+    <title>Maxence RANC – Portfolio BTS SIO SISR</title>
+    <meta name="description" content="Portfolio de Maxence RANC, étudiant en BTS SIO option SISR en alternance chez Axis Solutions : expériences, projets, compétences et veille technologique.">
     <link rel="stylesheet" href="style.css">
+    <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 
 <body>
     <header>
-        <h1>RANC Maxence - Étudiant BTS Services Informatiques aux Organisations</h1>
+        <a class="brand" href="index.html"><span class="brand-nom">Maxence RANC</span><span class="brand-role">BTS SIO SISR · Alternant</span></a>
+        <button class="theme-toggle" type="button" aria-label="Passer en thème sombre" title="Changer de thème"><svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
 
         <nav id="menu">
             <ul>
@@ -60,6 +64,7 @@
                         </li>
                     </ul>
                 </li>
+                <li><a href="veille.html">Veille</a></li>
                 <li><a href="divers.html">Divers</a></li>
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -68,7 +73,30 @@
 
     </header>
     <main>
-        <img id="PhotoDeMoi" src="Photo.jpg" width=150px>
+        <div class="hero">
+            <canvas class="hero-reseau" aria-hidden="true"></canvas>
+            <img id="PhotoDeMoi" src="Photo.jpg" alt="Photo de Maxence RANC">
+            <div class="hero-texte">
+                <p class="hero-salut">Bonjour, je suis</p>
+                <h1>Maxence RANC</h1>
+                <p class="hero-sous-titre">
+                    Étudiant en <b>BTS SIO option SISR</b> (systèmes et réseaux), en alternance chez
+                    <b>Axis Solutions</b> près de Vichy. Je souhaite devenir <b>administrateur réseau</b>.
+                </p>
+                <div class="boutons">
+                    <a class="bouton bouton-principal" href="projets.html">Voir mes projets</a>
+                    <a class="bouton bouton-secondaire" href="CV_Maxence.pdf" download>Télécharger mon CV</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-stats">
+            <div class="hero-stat"><strong>2<sup>e</sup> année</strong><span>BTS SIO SISR</span></div>
+            <div class="hero-stat"><strong>Alternance</strong><span>Axis Solutions (ESN)</span></div>
+            <div class="hero-stat"><strong>CCNAv7</strong><span>Certification Cisco</span></div>
+            <div class="hero-stat"><strong>9 projets</strong><span>réalisés en BTS</span></div>
+        </div>
+
         <section id="a-propos-de-moi">
           <h2>À propos de moi</h2>
           <p>
@@ -81,7 +109,31 @@
           </p>
         </section>
 
+        <section id="acces-rapide">
+            <h2>Découvrir mon portfolio</h2>
+            <div class="acces-grille">
+                <a class="acces-carte" href="experience.html"><b>Expériences</b><span>Alternance Axis Solutions, stage AND3000…</span></a>
+                <a class="acces-carte" href="projets.html"><b>Projets</b><span>Câblage, réseau, Windows Server, multiboot…</span></a>
+                <a class="acces-carte" href="competences.html"><b>Compétences</b><span>Systèmes, réseaux, virtualisation, cybersécurité</span></a>
+                <a class="acces-carte" href="formation.html"><b>Formation</b><span>BTS SIO, CCNA, BUT R&amp;T, bac NSI</span></a>
+                <a class="acces-carte" href="veille.html"><b>Veille technologique</b><span>La 6G : norme, essais et limites</span></a>
+                <a class="acces-carte" href="contact.html"><b>Contact</b><span>Téléphone, e-mail et LinkedIn</span></a>
+            </div>
+        </section>
+
     </main>
 
-    </body>
+        <footer class="site-footer">
+        <div class="footer-inner">
+            <p><b>Maxence RANC</b> · BTS SIO option SISR · Alternant chez Axis Solutions</p>
+            <p class="footer-liens">
+                <a href="contact.html">Contact</a>
+                <a href="https://www.linkedin.com/in/maxence-ranc-b832492aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="cv.html">CV</a>
+            </p>
+            <p class="footer-copy">© <span id="annee">2026</span> Maxence RANC</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
 </html>

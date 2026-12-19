@@ -5,11 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Expériences en formation</title>
     <link rel="stylesheet" href="style.css">
+    <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 
 <body>
     <header>
-        <h1>RANC Maxence - Étudiant BTS Services Informatiques aux Organisations</h1>
+        <a class="brand" href="index.html"><span class="brand-nom">Maxence RANC</span><span class="brand-role">BTS SIO SISR · Alternant</span></a>
+        <button class="theme-toggle" type="button" aria-label="Passer en thème sombre" title="Changer de thème"><svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
         <nav id="menu">
             <ul>
                 <li><a href="index.html">À propos</a></li>
@@ -59,6 +62,7 @@
                         </li>
                     </ul>
                 </li>
+                <li><a href="veille.html">Veille</a></li>
                 <li><a href="divers.html">Divers</a></li>
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -66,96 +70,138 @@
         </nav>
     </header>
 
-    <section id="experience-professionnelles">
-        <h2>Expériences en formation</h2>
+        <main class="projets-page">
 
-        <!-- Alternance Axis Solutions (en cours) -->
-        <div class="Usine" id="alternance-axis">
-          <h3>Alternance - Axis Solutions :</h3>
-          <p>
-            <b>Entreprise : Axis Solutions (ESN) – Creuzier-le-Vieux (03), près de Vichy | Depuis septembre 2026 (en cours)</b>
-          </p>
-          <p>
-            Dans le cadre de mon alternance de deuxième année de BTS SIO, j'interviens au sein de l'équipe technique d'Axis Solutions, entreprise de services numériques qui accompagne des clients professionnels dans la gestion de leur parc informatique. J'y participe à des projets d'infrastructure, à des interventions sur site et au support utilisateur.
-          </p>
-
-          <h4 class="mission-titre">Connexion d'une baie de stockage NetApp à un serveur Hyper-V <span class="statut-badge">En cours</span></h4>
-          <div class="usine-contenu">
-            <p>
-            L'objectif est de mettre à disposition d'un serveur Hyper-V un espace de stockage supplémentaire, nécessaire à la migration de machines virtuelles clients. J'ai étudié la solution à mettre en place et identifié le matériel manquant pour réaliser la connexion (câbles, carte réseau / carte HBA côté serveur). Le projet reste en attente de ce matériel avant de pouvoir passer à la mise en œuvre.
-          </p>
-            <img src="baie-netapp.png" alt="Baie de stockage NetApp">
-          </div>
-
-          <h4 class="mission-titre">Mise en place de la sauvegarde sur un nouveau NAS client</h4>
-          <ul>
-            <li>Recensement des utilisateurs et des postes (nom, prénom, nom du PC)</li>
-            <li>Création d'un dossier partagé par utilisateur sur le NAS Synology</li>
-            <li>Création d'un dossier « transfert » commun, purgé automatiquement au bout de 15 jours</li>
-            <li>Déploiement des lecteurs réseau sur chaque poste</li>
-            <li>Configuration de l'outil de synchronisation Synology pour sauvegarder les données des PC vers le NAS</li>
-          </ul>
-
-          <h4 class="mission-titre">Interventions de dépannage sur site</h4>
-          <ul>
-            <li>Remplacement d'écrans sous garantie : diagnostic de la panne, prise de contact avec le SAV du fabricant, suivi de la livraison puis remplacement chez le client</li>
-            <li>Participation au dépannage d'une imprimante à tickets industrielle</li>
-            <li>Résolution d'une panne Internet : nouvel adressage IP du pare-feu et ajustement de la règle NAT sur la box</li>
-            <li>Rétablissement d'une ligne téléphonique en lien avec l'opérateur (passage du port 4 de la box en mode bridge)</li>
-          </ul>
-
-          <h4 class="mission-titre">Gestion des tickets et support utilisateur</h4>
-          <ul>
-            <li>Prise en charge des demandes des utilisateurs (messagerie, postes de travail, etc.)</li>
-            <li>Contact téléphonique, diagnostic, résolution et suivi de chaque demande jusqu'à la clôture du ticket</li>
-            <li>Rédaction d'un tutoriel pour désactiver les mises à jour automatiques via le registre Windows</li>
-          </ul>
+        <div class="projets-intro">
+            <h1 class="cache-visuel">Expériences professionnelles en formation</h1>
+            <nav class="annee-onglets" aria-label="Choisir le type d'expérience">
+                <a href="experience.html" aria-current="page">En formation</a>
+                <a href="experience-hors.html">Hors formation</a>
+            </nav>
         </div>
 
-        <!-- Stage AND3000 -->
-        <div class="Usine" id="stage-and3000">
-          <h3>Stage - AND3000 :</h3>
-
-          <div class="usine-contenu">
-            <div>
-              <p>
-                <b>Entreprise : AND3000 – Gannat (03) | Stage de 1ère année de BTS SIO</b>
-              </p>
-              <p>
-                Durant ce stage effectué dans le cadre de ma première année de BTS SIO, j'ai intégré l'équipe technique d'AND3000, prestataire de services informatiques implanté à Gannat, dans l'Allier. Cette immersion en entreprise m'a permis de découvrir le quotidien d'un technicien support et de mettre en pratique les compétences acquises en cours.
-              </p>
-              <p>
-                Au cours de cette période, j'ai pu participer à différentes missions techniques :
-              </p>
-              <ul>
-                <li>Support utilisateur et résolution d'incidents matériels et logiciels</li>
-                <li>Préparation, configuration et déploiement de postes de travail</li>
-                <li>Installation et configuration en client-serveur du logiciel de gestion EBP</li>
-                <li>Interventions sur les équipements réseau (switchs, routeurs, câblage)</li>
-                <li>Déploiement et configuration de phpIPAM pour la gestion des adresses IP</li>
-                <li>Découverte de l'administration d'annuaires (Active Directory) et de la gestion des accès</li>
-                <li>Rédaction de documentation technique liée aux interventions réalisées</li>
-              </ul>
-              <p>
-                Cette expérience m'a permis de confirmer mon intérêt pour le domaine de l'infrastructure et des systèmes, tout en développant mon autonomie, ma rigueur et ma capacité à échanger avec les utilisateurs finaux comme avec les membres de l'équipe technique.
-              </p>
+        <!-- ============ ALTERNANCE AXIS SOLUTIONS ============ -->
+        <article class="fiche" id="alternance-axis">
+            <div class="fiche-tete">
+                <p class="fiche-meta"><span class="fiche-statut en-cours">En cours</span><span>Depuis septembre 2026</span></p>
+                <h2>Alternance chez Axis Solutions</h2>
+                <p class="fiche-resume">Dans le cadre de mon alternance de deuxième année de BTS SIO, j'interviens au sein de l'équipe technique d'Axis Solutions, entreprise de services numériques qui accompagne des clients professionnels dans la gestion de leur parc informatique. J'y participe à des projets d'infrastructure, à des interventions sur site et au support utilisateur.</p>
             </div>
+            <div class="fiche-corps">
+                <aside class="fiche-cote">
+                    <img loading="lazy" src="baie-netapp.png" alt="Baie de stockage NetApp">
+                    <h3>Entreprise</h3>
+                    <p>Axis Solutions (ESN), Creuzier-le-Vieux (03), près de Vichy.</p>
+                    <h3>Outils et notions</h3>
+                    <div class="tags">
+                        <span class="tag">Hyper-V</span>
+                        <span class="tag">NetApp</span>
+                        <span class="tag">NAS Synology</span>
+                        <span class="tag">Pare-feu et NAT</span>
+                        <span class="tag">Tickets</span>
+                        <span class="tag">Support utilisateur</span>
+                    </div>
+                </aside>
+                <div class="fiche-principal">
+                    <div class="mission">
+                        <h3>Connexion d'une baie de stockage NetApp à un serveur Hyper-V <span class="fiche-statut en-cours">En cours</span></h3>
+                        <p>L'objectif est de mettre à disposition d'un serveur Hyper-V un espace de stockage supplémentaire, nécessaire à la migration de machines virtuelles clients. J'ai étudié la solution à mettre en place et identifié le matériel manquant pour réaliser la connexion (câbles, carte réseau / carte HBA côté serveur). Le projet reste en attente de ce matériel avant de pouvoir passer à la mise en œuvre.</p>
+                    </div>
+                    <div class="mission">
+                        <h3>Mise en place de la sauvegarde sur un nouveau NAS client</h3>
+                        <ul>
+                            <li>Recensement des utilisateurs et des postes (nom, prénom, nom du PC).</li>
+                            <li>Création d'un dossier partagé par utilisateur sur le NAS Synology.</li>
+                            <li>Création d'un dossier « transfert » commun, purgé automatiquement au bout de 15 jours.</li>
+                            <li>Déploiement des lecteurs réseau sur chaque poste.</li>
+                            <li>Configuration de l'outil de synchronisation Synology pour sauvegarder les données des PC vers le NAS.</li>
+                        </ul>
+                    </div>
+                    <div class="mission">
+                        <h3>Interventions de dépannage sur site</h3>
+                        <ul>
+                            <li>Remplacement d'écrans sous garantie : diagnostic de la panne, prise de contact avec le SAV du fabricant, suivi de la livraison puis remplacement chez le client.</li>
+                            <li>Participation au dépannage d'une imprimante à tickets industrielle.</li>
+                            <li>Résolution d'une panne Internet : nouvel adressage IP du pare-feu et ajustement de la règle NAT sur la box.</li>
+                            <li>Rétablissement d'une ligne téléphonique en lien avec l'opérateur (passage du port 4 de la box en mode bridge).</li>
+                        </ul>
+                    </div>
+                    <div class="mission">
+                        <h3>Gestion des tickets et support utilisateur</h3>
+                        <ul>
+                            <li>Prise en charge des demandes des utilisateurs (messagerie, postes de travail, etc.).</li>
+                            <li>Contact téléphonique, diagnostic, résolution et suivi de chaque demande jusqu'à la clôture du ticket.</li>
+                            <li>Rédaction d'un tutoriel pour désactiver les mises à jour automatiques via le registre Windows.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </article>
 
-            <img src="and3000.png" alt="AND3000 - Gannat">
-          </div>
+        <!-- ============ STAGE AND3000 ============ -->
+        <article class="fiche" id="stage-and3000">
+            <div class="fiche-tete">
+                <p class="fiche-meta"><span class="fiche-statut">Terminé</span><span>Stage de 1re année de BTS SIO</span></p>
+                <h2>Stage chez AND3000</h2>
+                <p class="fiche-resume">Durant ce stage effectué dans le cadre de ma première année de BTS SIO, j'ai intégré l'équipe technique d'AND3000, prestataire de services informatiques implanté à Gannat, dans l'Allier. Cette immersion en entreprise m'a permis de découvrir le quotidien d'un technicien support et de mettre en pratique les compétences acquises en cours.</p>
+            </div>
+            <div class="fiche-corps">
+                <aside class="fiche-cote">
+                    <img loading="lazy" src="and3000.png" alt="Logo d'AND3000">
+                    <h3>Entreprise</h3>
+                    <p>AND3000, Gannat (03).</p>
+                    <h3>Outils et notions</h3>
+                    <div class="tags">
+                        <span class="tag">EBP</span>
+                        <span class="tag">phpIPAM</span>
+                        <span class="tag">Active Directory</span>
+                        <span class="tag">Switchs et routeurs</span>
+                        <span class="tag">Support utilisateur</span>
+                    </div>
+                </aside>
+                <div class="fiche-principal">
+                    <div class="fiche-detail">
+                        <h3>Mes missions</h3>
+                        <ul>
+                            <li>Support utilisateur et résolution d'incidents matériels et logiciels.</li>
+                            <li>Préparation, configuration et déploiement de postes de travail.</li>
+                            <li>Installation et configuration en client-serveur du logiciel de gestion EBP.</li>
+                            <li>Interventions sur les équipements réseau (switchs, routeurs, câblage).</li>
+                            <li>Déploiement et configuration de phpIPAM pour la gestion des adresses IP.</li>
+                            <li>Découverte de l'administration d'annuaires (Active Directory) et de la gestion des accès.</li>
+                            <li>Rédaction de documentation technique liée aux interventions réalisées.</li>
+                        </ul>
+                    </div>
+                    <figure class="avis">
+                        <p>Cette expérience m'a permis de confirmer mon intérêt pour le domaine de l'infrastructure et des systèmes, tout en développant mon autonomie, ma rigueur et ma capacité à échanger avec les utilisateurs finaux comme avec les membres de l'équipe technique.</p>
+                        <figcaption>Ce que j'en retiens</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- ============ STAGE DE 3E ============ -->
+        <article class="fiche" id="stage-3eme">
+            <div class="fiche-tete">
+                <p class="fiche-meta"><span class="fiche-statut">Terminé</span><span>Stage de 3e</span></p>
+                <h2>Stage de 3e au LIMOS</h2>
+                <p class="fiche-resume">Pendant ce stage, j'ai pu découvrir le monde de la programmation aux côtés d'un doctorant en mathématiques spécialisé dans la sécurité, plus précisément celle de WhatsApp. J'ai eu l'opportunité de plonger dans le domaine de l'intelligence artificielle, en découvrant divers algorithmes et leur fonctionnement. J'ai aussi pu coder un mini-jeu vidéo et tester plusieurs types de code, dont une reproduction graphique d'une maison.</p>
+                <p class="fiche-meta" style="margin: 14px 0 0">Lieu : LIMOS (Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes), Clermont-Ferrand (63)</p>
+            </div>
+        </article>
+
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><b>Maxence RANC</b> · BTS SIO option SISR · Alternant chez Axis Solutions</p>
+            <p class="footer-liens">
+                <a href="contact.html">Contact</a>
+                <a href="https://www.linkedin.com/in/maxence-ranc-b832492aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="cv.html">CV</a>
+            </p>
+            <p class="footer-copy">© <span id="annee">2026</span> Maxence RANC</p>
         </div>
-
-        <!-- Stage de 3ème (le plus ancien) -->
-        <div class="Usine" id="stage-3eme">
-          <h3>Stage de 3ème :</h3>
-          <p>
-            <b>LIMOS (Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes) – Clermont-Ferrand (63)</b>
-          </p>
-          <p>
-            Pendant ce stage, j'ai pu découvrir le monde de la programmation aux côtés d'un doctorant en mathématiques spécialisé dans la sécurité, plus précisément celle de WhatsApp. Au cours de cette expérience, j'ai eu l'opportunité de plonger dans le domaine de l'intelligence artificielle, en découvrant divers algorithmes et leur fonctionnement appliqué à l'IA. De plus, j'ai pu coder un mini-jeu vidéo et tester plusieurs types de code, y compris une reproduction graphique d'une maison.
-          </p>
-        </div>
-
-    </section>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>

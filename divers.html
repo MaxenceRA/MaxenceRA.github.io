@@ -5,12 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Divers</title>
     <link rel="stylesheet" href="style.css">
+    <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   </head>
 
 <body>
 
   <header>
-    <h1>RANC Maxence - Étudiant BTS Services Informatiques aux Organisations</h1>
+    <a class="brand" href="index.html"><span class="brand-nom">Maxence RANC</span><span class="brand-role">BTS SIO SISR · Alternant</span></a>
+        <button class="theme-toggle" type="button" aria-label="Passer en thème sombre" title="Changer de thème"><svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
 
     <nav id="menu">
             <ul>
@@ -61,6 +64,7 @@
                         </li>
                     </ul>
                 </li>
+                <li><a href="veille.html">Veille</a></li>
                 <li><a href="divers.html" class="active">Divers</a></li>
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -72,24 +76,36 @@
       <h2>Divers</h2>
 <h3><B>Passion :</B></h3>
       <div class="Rallye">
-        <img class="image3" src="Rallye.jpg" alt="Description de l'image">
+        <img loading="lazy" class="image3" src="Rallye.jpg" alt="Voiture de rallye">
         <p><b>Rallye</b><br>
           Depuis plusieurs années, ma passion pour le rallye est grandissante. Chaque année, je me rends à la finale des rallyes de France, située aux environs de Lyon. Fort de cet engouement, mon ambition est désormais de concrétiser cette passion en m'engageant activement dans le monde du rallye.
         </p>
       </div>
 
 <div class="Muscu">
-        <img class="image3" src="MuscuSalle.jpg" alt="Description de l'image">
+        <img loading="lazy" class="image3" src="MuscuSalle.jpg" alt="Salle de musculation">
         <p><b>Musculation</b><br>
           J'aime faire de la musculation, l'un de mes plus grands passe-temps qui me permet de me détendre et de chasser le stress. Cela fait plus d'un an que j'en fais deux fois par semaine, et j'y vais avec un ami qui m'aide à rester concentré pendant la séance.
         </p>
       </div>
 
 <div class="Manga">
-        <img class="image3" src="Anime.jpg" alt="Description de l'image">
+        <img loading="lazy" class="image3" src="Anime.jpg" alt="Illustration d'animé">
         <p><b>Animé</b><br>
           J'apprécie énormément visionner des animés. Cela me permet de plonger dans de nouveaux mondes en m'immergeant dans la peau du personnage principal de l'histoire, me donnant ainsi l'opportunité de comprendre son histoire et son passé. J'ai une préférence particulière pour les animés de romance tels que "White Album 2", "Charlotte" et "Toradora!".        </p>
       </div>
 </section>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><b>Maxence RANC</b> · BTS SIO option SISR · Alternant chez Axis Solutions</p>
+            <p class="footer-liens">
+                <a href="contact.html">Contact</a>
+                <a href="https://www.linkedin.com/in/maxence-ranc-b832492aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="cv.html">CV</a>
+            </p>
+            <p class="footer-copy">© <span id="annee">2026</span> Maxence RANC</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>

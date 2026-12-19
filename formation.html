@@ -5,11 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formation</title>
     <link rel="stylesheet" href="style.css">
+    <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 
 <body>
     <header>
-        <h1>RANC Maxence - Étudiant BTS Services Informatiques aux Organisations</h1>
+        <a class="brand" href="index.html"><span class="brand-nom">Maxence RANC</span><span class="brand-role">BTS SIO SISR · Alternant</span></a>
+        <button class="theme-toggle" type="button" aria-label="Passer en thème sombre" title="Changer de thème"><svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
         
         <nav id="menu">
             <ul>
@@ -60,6 +63,7 @@
                         </li>
                     </ul>
                 </li>
+                <li><a href="veille.html">Veille</a></li>
                 <li><a href="divers.html">Divers</a></li>
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -67,117 +71,131 @@
         </nav>
     </header>
 
-    <section id="formation">
-      <h2>Formation</h2>
-      <ul>
-        <li>
-          <h3><b>Diplôme :</b></h3>
-          <p>
-            <b>- Septembre 2025 (en cours) : 1ère année de BTS Services informatiques aux Organisations, Lycée Albert Londres Cusset (03)</b>,
-            formation sur la conception de réseaux, sécurité informatique, RGPD, CNIL
-            <br><br>
-            <b>- Septembre 2024 : Certification CCNAv7 - Introduction to Networks – Cisco Networking Academy </b>
-            <br>
-            Certification reconnue mondialement délivrée par Cisco, validant les compétences fondamentales en réseaux informatiques : modèles OSI/TCP-IP, adressage IP, routage, commutation et sécurité de base.
-            <br>
-            <img src="certif-ccna.png" alt="Certification CCNAv7 - Cisco Networking Academy"
-                 style="display: block; max-width: 480px; width: 100%; margin: 18px auto;
-                        border-radius: 10px; box-shadow: 0 6px 24px rgba(0,0,0,0.15);
-                        border: 1px solid var(--border);">
-            <br>
-            <b>- Septembre 2023 : Obtention de la 1ère année BUT Réseaux et Télécommunications, Université Clermont Auvergne (63)</b>,
-            formation sur la conception de réseaux, sécurité informatique ainsi que la télécommunication<br>
-            <br>
-            <b>- Certification PIX 2022 : Lycée Jean Zay, Thiers (63).</b> 
-            Certification évaluant les compétences numérques (400 points)<br>
-            <br>
-            <b>- Baccalauréat Général 2022/2023 : Lycée Jean Zay, Thiers (63).</b> J'ai réussi mon baccalauréat général avec la spécialités Mathématiques et Numériques, Sciences Informatiques (NSI). Cette orientation m'a permis d'explorer le domaine de l'informatique. La spécialité NSI m'a fourni des compétences approfondies en réseaux et en programmation (Python). Grâce à cette formation, j'ai acquis une compréhension approfondie du fonctionnement des réseaux ainsi que la capacité à coder des algorithmes.
-          </p>
-        </li>
-        <li>
-          <h3>Autre formation :</h3>
-          <p>- Permis B</p>
-        </li>
-      </ul>
-    </section>
+        <main class="projets-page">
 
-    <section id="bts-sio">
-        <h2>BTS Services Informatiques aux Organisations (SIO)</h2>
-        <p>
-            <a href="https://albert-londres-cusset.ent.auvergnerhonealpes.fr/orientation-formations/enseignement-superieur-bts-/bts-services-informatiques-aux-organisations-sio-/"
-               target="_blank" rel="noopener noreferrer" style="font-weight: bold; color: #2980b9;">
-               > Lien vers le site du lycée
-            </a>
-        </p>
-             
-        <p>
-          Le BTS Services Informatiques aux Organisations (SIO) est une formation en deux ans
-          qui prépare aux métiers de l’informatique en entreprise. Elle permet d’acquérir
-          des compétences solides aussi bien en développement qu’en administration des systèmes
-          et des réseaux.
-        </p>
-      
-        <div class="BTS">
-          <div class="Option">
-            <h3>Option SLAM</h3>
+        <h1 class="page-titre">Formation</h1>
 
-            <img src="image-slam.jpg" alt="Spécialité SLAM" style="width: 100%; border-radius: 10px; margin-bottom: 15px;">
+        <!-- ============ PARCOURS ============ -->
+        <article class="fiche fiche-bloc" id="formation">
+            <h2>Mon parcours</h2>
+            <ol class="parcours">
+                <li>
+                    <span class="parcours-date">Déc. 2026</span>
+                    <div>
+                        <h3>Certification PIX, obtenue</h3>
+                        <p>Certification évaluant les compétences numériques.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="parcours-date">Depuis sept. 2025</span>
+                    <div>
+                        <h3>BTS Services Informatiques aux Organisations, option SISR</h3>
+                        <p class="parcours-lieu">Lycée Albert Londres, Cusset (03) · 2e année en alternance chez Axis Solutions</p>
+                        <p>Formation sur la conception de réseaux, la sécurité informatique, le RGPD et la CNIL.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="parcours-date">Sept. 2024</span>
+                    <div>
+                        <h3>Certification CCNAv7 : Introduction to Networks</h3>
+                        <p class="parcours-lieu">Cisco Networking Academy</p>
+                        <p>Certification reconnue mondialement délivrée par Cisco, validant les compétences fondamentales en réseaux informatiques : modèles OSI/TCP-IP, adressage IP, routage, commutation et sécurité de base.</p>
+                        <img loading="lazy" src="certif-ccna.png" alt="Certification CCNAv7 - Cisco Networking Academy">
+                    </div>
+                </li>
+                <li>
+                    <span class="parcours-date">2023 – 2024</span>
+                    <div>
+                        <h3>1re année de BUT Réseaux et Télécommunications, validée</h3>
+                        <p class="parcours-lieu">Université Clermont Auvergne (63)</p>
+                        <p>J'ai suivi et validé la première année de ce BUT, une formation sur la conception de réseaux, la sécurité informatique et les télécommunications.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="parcours-date">2022 – 2023</span>
+                    <div>
+                        <h3>Baccalauréat général, spécialités Mathématiques et NSI</h3>
+                        <p class="parcours-lieu">Lycée Jean Zay, Thiers (63)</p>
+                        <p>Cette orientation m'a permis d'explorer le domaine de l'informatique. La spécialité NSI (Numérique et Sciences Informatiques) m'a apporté des compétences en réseaux et en programmation (Python) : j'ai compris le fonctionnement des réseaux et appris à coder des algorithmes.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="parcours-date">Autre</span>
+                    <div>
+                        <h3>Permis B</h3>
+                    </div>
+                </li>
+            </ol>
+        </article>
 
-            <p>
-              L’option <b>SLAM (Solutions Logicielles et Applications Métiers)</b> est orientée
-              vers le développement d’applications. Elle forme à la conception, au développement,
-              au test et à la maintenance de solutions logicielles répondant aux besoins des entreprises.
-            </p>
-            <ul>
-              <li>Développement d’applications (web, client-serveur)</li>
-              <li>Programmation (Java, PHP, SQL, etc.)</li>
-              <li>Gestion des bases de données</li>
-              <li>Maintenance et évolution des applications</li>
-            </ul>
-          </div>
-      
-          <div class="Option">
-            <h3>Option SISR (ma spécialité)</h3>
-            
-            <img src="image-sisr.jpg" alt="Spécialité SISR" style="width: 100%; border-radius: 10px; margin-bottom: 15px;">
+        <!-- ============ BTS SIO ============ -->
+        <article class="fiche fiche-bloc" id="bts-sio">
+            <h2>Le BTS SIO</h2>
+            <p style="max-width: 70ch">Le BTS Services Informatiques aux Organisations (SIO) est une formation en deux ans qui prépare aux métiers de l'informatique en entreprise. Elle permet d'acquérir des compétences solides aussi bien en développement qu'en administration des systèmes et des réseaux.</p>
+            <p><a class="fiche-lien" href="https://albert-londres-cusset.ent.auvergnerhonealpes.fr/orientation-formations/enseignement-superieur-bts-/bts-services-informatiques-aux-organisations-sio-/" target="_blank" rel="noopener noreferrer">Voir la formation sur le site du lycée</a></p>
 
-            <p>
-              L’option <b>SISR (Solutions d’Infrastructure, Systèmes et Réseaux)</b> est orientée
-              vers l’administration des systèmes, des réseaux et la cybersécurité.
-              C’est la spécialité que j’ai choisie et que je souhaite approfondir.
-            </p>
-            <ul>
-              <li>Installation et administration de serveurs (Linux, Windows)</li>
-              <li>Gestion des réseaux (LAN, WAN, routage, VLAN)</li>
-              <li>Sécurisation des infrastructures (pare-feu, VPN, sauvegardes)</li>
-              <li>Supervision et maintenance des systèmes</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="Pourquoi">
-            <h3>Pourquoi ce lycée et ce BTS ?</h3>
-      
-            <div class="pourquoi-contenu">
-              <div class="pourquoi-photos">
-                <img src="lycee-albert-londres.jpg" alt="Lycée Albert Londres Cusset">
-                <img src="Acces_gymnase.jpg" alt="Accès gymnase Lycée Albert Londres">
-              </div>
-      
-              <p>
-                J’ai choisi le <b>Lycée Albert Londres à Cusset</b> pour sa réputation dans le domaine
-                de l’informatique et la qualité de son encadrement.  
-                Le BTS SIO m’a attiré car il combine théorie et pratique et permet de développer
-                des compétences solides dans les deux spécialités SLAM et SISR.
-                <br><br>
-                <b>Ma spécialité SISR</b> correspond parfaitement à mon projet professionnel, car
-                mon objectif à long terme est de <b>devenir administrateur réseau</b>.  
-                Ce métier me permettra de concevoir, sécuriser et maintenir des infrastructures
-                informatiques fiables au sein des entreprises, un domaine qui m’intéresse
-                particulièrement et dans lequel je souhaite m’investir pleinement.
-              </p>
+            <div class="fiche-colonnes" style="margin-top: 22px">
+                <div class="option-carte">
+                    <img loading="lazy" src="image-slam.jpg" alt="Illustration de l'option SLAM">
+                    <div>
+                        <h3>Option SLAM</h3>
+                        <p>L'option SLAM (Solutions Logicielles et Applications Métiers) est orientée vers le développement d'applications. Elle forme à la conception, au développement, au test et à la maintenance de logiciels répondant aux besoins des entreprises.</p>
+                        <ul>
+                            <li>Développement d'applications (web, client-serveur)</li>
+                            <li>Programmation (Java, PHP, SQL, etc.)</li>
+                            <li>Gestion des bases de données</li>
+                            <li>Maintenance et évolution des applications</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="option-carte ma-specialite">
+                    <img loading="lazy" src="image-sisr.jpg" alt="Illustration de l'option SISR">
+                    <div>
+                        <h3>Option SISR, ma spécialité</h3>
+                        <p>L'option SISR (Solutions d'Infrastructure, Systèmes et Réseaux) est orientée vers l'administration des systèmes, des réseaux et la cybersécurité. C'est la spécialité que j'ai choisie et que je souhaite approfondir.</p>
+                        <ul>
+                            <li>Installation et administration de serveurs (Linux, Windows)</li>
+                            <li>Gestion des réseaux (LAN, WAN, routage, VLAN)</li>
+                            <li>Sécurisation des infrastructures (pare-feu, VPN, sauvegardes)</li>
+                            <li>Supervision et maintenance des systèmes</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
+        </article>
+
+        <!-- ============ POURQUOI ============ -->
+        <article class="fiche fiche-bloc" id="pourquoi">
+            <h2>Pourquoi ce lycée et ce BTS ?</h2>
+            <div class="pourquoi-fiche">
+                <div class="photos">
+                    <img loading="lazy" src="lycee-albert-londres.jpg" alt="Lycée Albert Londres, Cusset">
+                    <img loading="lazy" src="Acces_gymnase.jpg" alt="Accès au gymnase du lycée Albert Londres">
+                </div>
+                <div>
+                    <p>J'ai choisi le lycée Albert Londres à Cusset pour sa réputation dans le domaine de l'informatique et la qualité de son encadrement. Le BTS SIO m'a attiré car il combine théorie et pratique et permet de développer des compétences solides dans les deux spécialités SLAM et SISR.</p>
+                    <figure class="avis">
+                        <p>Ma spécialité SISR correspond parfaitement à mon projet professionnel, car mon objectif à long terme est de devenir administrateur réseau. Ce métier me permettra de concevoir, sécuriser et maintenir des infrastructures informatiques fiables au sein des entreprises.</p>
+                        <figcaption>Mon projet professionnel</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><b>Maxence RANC</b> · BTS SIO option SISR · Alternant chez Axis Solutions</p>
+            <p class="footer-liens">
+                <a href="contact.html">Contact</a>
+                <a href="https://www.linkedin.com/in/maxence-ranc-b832492aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="cv.html">CV</a>
+            </p>
+            <p class="footer-copy">© <span id="annee">2026</span> Maxence RANC</p>
         </div>
-    </section>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>

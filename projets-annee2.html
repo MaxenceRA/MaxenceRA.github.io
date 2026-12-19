@@ -5,11 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projets - 2ème année BTS</title>
     <link rel="stylesheet" href="style.css">
+    <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 
 <body>
     <header>
-        <h1>RANC Maxence - Étudiant BTS Services Informatiques aux Organisations</h1>
+        <a class="brand" href="index.html"><span class="brand-nom">Maxence RANC</span><span class="brand-role">BTS SIO SISR · Alternant</span></a>
+        <button class="theme-toggle" type="button" aria-label="Passer en thème sombre" title="Changer de thème"><svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
 
         <nav id="menu">
             <ul>
@@ -60,6 +63,7 @@
                         </li>
                     </ul>
                 </li>
+                <li><a href="veille.html">Veille</a></li>
                 <li><a href="divers.html">Divers</a></li>
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -67,68 +71,30 @@
         </nav>
     </header>
 
-    <main>
-        <section id="projets-sio">
-            <h2>Projets - 2ème année BTS SIO</h2>
-            <p style="text-align: center; color: var(--text-light); margin-bottom: 2em;">
-                Travaux pratiques et ateliers de professionnalisation en cours de réalisation.
-            </p>
+    <main class="projets-page">
 
-        <div class="projet-card" id="tp-admin-windows">
-            <div class="projet-header">
-                <h3>Administration d'un serveur Windows</h3>
-                <span class="statut-badge">Terminé</span>
+        <div class="projets-intro">
+            <h1 class="cache-visuel">Mes réalisations de 2e année</h1>
+            <nav class="annee-onglets" aria-label="Choisir l'année">
+                <a href="projets.html">1re année</a>
+                <a href="projets-annee2.html" aria-current="page">2e année</a>
+            </nav>
+        </div>
+
+        <!-- ============ ADMINISTRATION WINDOWS ============ -->
+        <article class="fiche" id="tp-admin-windows">
+            <div class="fiche-tete">
+                <p class="fiche-meta"><span class="fiche-statut">Terminé</span><span>Du 8 au 25 septembre 2026</span></p>
+                <h2>Administration d'un serveur Windows</h2>
+                <p class="fiche-resume">Pour sa nouvelle infrastructure informatique, l'agence HSH-Toulouse avait besoin d'un serveur Windows centralisant la gestion des utilisateurs, des fichiers et des services réseau. Ma mission consistait à installer et configurer ce serveur ainsi que l'ensemble des services associés.</p>
             </div>
-            <p style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 4px;">Du 08/09/2026 au 25/09/2026</p>
-
-            <div class="mission-text">
-                <div class="mission-block">
-                    <h4>Contexte &amp; rôle</h4>
-                    <p>Dans le cadre de la création d'une nouvelle infrastructure informatique, l'agence HSH-Toulouse avait besoin d'un serveur Windows centralisant la gestion des utilisateurs, des fichiers et des services réseau. Ma mission consistait à installer et configurer ce serveur ainsi que l'ensemble des services associés.</p>
-                </div>
-
-                <div class="mission-block">
-                    <h4>Client</h4>
+            <div class="fiche-corps">
+                <aside class="fiche-cote">
+                    <h3>Client</h3>
                     <p>HSH-Toulouse</p>
-                </div>
-
-                <div class="grid-layout">
-                    <div class="mission-block">
-                        <h4>Besoins exprimés</h4>
-                        <ul>
-                            <li>Centraliser la gestion des comptes utilisateurs</li>
-                            <li>Organiser le stockage des fichiers et contrôler les accès via les droits NTFS</li>
-                            <li>Assurer la résolution de noms (DNS) et l'attribution automatique des adresses IP (DHCP)</li>
-                        </ul>
-                    </div>
-                    <div class="mission-block">
-                        <h4>Documents fournis</h4>
-                        <ul>
-                            <li>Aucun document fourni</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="mission-block">
-                    <h4>Tâches réalisées</h4>
-                    <ul>
-                        <li>Installation et préparation du serveur Windows</li>
-                        <li>Mise en place d'un domaine Active Directory et gestion des utilisateurs</li>
-                        <li>Configuration des services DNS et DHCP</li>
-                        <li>Déploiement du système de fichiers distribués (DFS)</li>
-                    </ul>
-                </div>
-
-                <div class="mission-block">
-                    <h4>Livrables</h4>
-                    <ul>
-                        <li>Procédures d'installation et de configuration de chaque service</li>
-                        <li>Schéma de l'infrastructure réseau réalisé sous Visio</li>
-                    </ul>
-                </div>
-
-                <div class="mission-block">
-                    <h4>Compétences mobilisées</h4>
+                    <h3>Documents fournis</h3>
+                    <p>Aucun document fourni.</p>
+                    <h3>Compétences mobilisées</h3>
                     <div class="tags">
                         <span class="tag">Active Directory</span>
                         <span class="tag">DNS</span>
@@ -136,123 +102,149 @@
                         <span class="tag">DFS</span>
                         <span class="tag">Windows 11</span>
                     </div>
-                </div>
-
-                <div class="grid-layout">
-                    <div class="points-negatifs">
-                        <b>Difficultés rencontrées</b>
+                </aside>
+                <div class="fiche-principal">
+                    <div class="fiche-detail">
+                        <h3>Besoins exprimés</h3>
                         <ul>
-                            <li>Aucune difficulté particulière, ce type d'installation m'étant déjà familier</li>
+                            <li>Centraliser la gestion des comptes utilisateurs.</li>
+                            <li>Organiser le stockage des fichiers et contrôler les accès via les droits NTFS.</li>
+                            <li>Assurer la résolution de noms (DNS) et l'attribution automatique des adresses IP (DHCP).</li>
                         </ul>
                     </div>
-                    <div class="points-positifs">
-                        <b>Apports</b>
-                        <ul>
-                            <li>Une compréhension plus fine du fonctionnement et de la configuration de chaque service</li>
-                        </ul>
+                    <div class="fiche-colonnes">
+                        <div class="fiche-detail">
+                            <h3>Tâches réalisées</h3>
+                            <ul>
+                                <li>Installation et préparation du serveur Windows.</li>
+                                <li>Mise en place d'un domaine Active Directory et gestion des utilisateurs.</li>
+                                <li>Configuration des services DNS et DHCP.</li>
+                                <li>Déploiement du système de fichiers distribués (DFS).</li>
+                            </ul>
+                        </div>
+                        <div class="fiche-detail">
+                            <h3>Livrables</h3>
+                            <ul>
+                                <li>Procédures d'installation et de configuration de chaque service.</li>
+                                <li>Schéma de l'infrastructure réseau réalisé sous Visio.</li>
+                            </ul>
+                        </div>
                     </div>
-                </div>
-
-                <div class="reflexion-personnelle">
-                    <b>Avis personnel :</b> ayant déjà réalisé ce type d'installation à plusieurs reprises, ce projet m'a permis d'aller plus loin dans la configuration des services et d'approfondir mes connaissances en administration Windows Server.
+                    <div class="bilan">
+                        <div class="bilan-difficultes">
+                            <h3>Difficultés</h3>
+                            <ul>
+                                <li>Aucune difficulté particulière, ce type d'installation m'étant déjà familier.</li>
+                            </ul>
+                        </div>
+                        <div class="bilan-acquis">
+                            <h3>Ce que j'ai appris</h3>
+                            <ul>
+                                <li>Une compréhension plus fine du fonctionnement et de la configuration de chaque service.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <figure class="avis">
+                        <p>Ayant déjà réalisé ce type d'installation à plusieurs reprises, ce projet m'a permis d'aller plus loin dans la configuration des services et d'approfondir mes connaissances en administration Windows Server.</p>
+                        <figcaption>Mon avis personnel</figcaption>
+                    </figure>
                 </div>
             </div>
-        </div>
+        </article>
 
-        <div class="projet-card" id="tp-travail-collaboratif">
-            <div class="projet-header">
-                <h3>Mise en place d'une solution de travail collaboratif</h3>
-                <span class="statut-badge">Terminé</span>
+        <!-- ============ TRAVAIL COLLABORATIF ============ -->
+        <article class="fiche" id="tp-travail-collaboratif">
+            <div class="fiche-tete">
+                <p class="fiche-meta"><span class="fiche-statut">Terminé</span></p>
+                <h2>Mise en place d'une solution de travail collaboratif</h2>
+                <p class="fiche-resume">L'agence HSH-Toulouse souhaite équiper ses collaborateurs d'un outil de travail collaboratif. À partir d'un cahier des charges détaillé, nous devions choisir puis déployer une solution répondant à plusieurs exigences : authentification via un annuaire LDAP, hébergement en zone démilitarisée (DMZ), partage de fichiers et agendas partagés.</p>
             </div>
-
-            <div class="mission-text">
-                <div class="mission-block">
-                    <h4>Contexte &amp; rôle</h4>
-                    <p>L'agence HSH-Toulouse souhaite équiper ses collaborateurs d'un outil de travail collaboratif. À partir d'un cahier des charges détaillé, notre mission consistait à sélectionner puis déployer une solution répondant à plusieurs exigences : authentification via un annuaire LDAP, hébergement en zone démilitarisée (DMZ), partage de fichiers et gestion d'agendas partagés.</p>
-                </div>
-
-                <div class="mission-block">
-                    <h4>Client</h4>
+            <div class="fiche-corps">
+                <aside class="fiche-cote">
+                    <h3>Client</h3>
                     <p>HSH-Toulouse</p>
-                </div>
-
-                <div class="grid-layout">
-                    <div class="mission-block">
-                        <h4>Besoins exprimés</h4>
-                        <ul>
-                            <li>Produire un document de référence réutilisable pour les AP suivants</li>
-                            <li>Comparer plusieurs solutions de travail collaboratif du marché</li>
-                            <li>Documenter techniquement la solution retenue</li>
-                            <li>Justifier le choix final dans une note technique</li>
-                        </ul>
-                    </div>
-                    <div class="mission-block">
-                        <h4>Documents fournis</h4>
-                        <ul>
-                            <li>Cahier des charges du client</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="mission-block">
-                    <h4>Tâches réalisées</h4>
-                    <ul>
-                        <li>Veille et étude des solutions de travail collaboratif existantes</li>
-                        <li>Élaboration d'un tableau comparatif selon les critères du cahier des charges</li>
-                        <li>Déploiement de Nextcloud sur un serveur Fedora</li>
-                        <li>Raccordement de Nextcloud à l'annuaire LDAP pour centraliser l'authentification</li>
-                        <li>Paramétrage du stockage et du partage de fichiers</li>
-                        <li>Rédaction de l'ensemble de la documentation utilisateur et technique</li>
-                    </ul>
-                </div>
-
-                <div class="mission-block">
-                    <h4>Livrables</h4>
-                    <ul>
-                        <li>Étude comparative des solutions</li>
-                        <li>Dossier de documentation technique</li>
-                        <li>Procédure d'installation de Nextcloud sous Fedora 44</li>
-                        <li>Procédure de configuration de l'authentification LDAP</li>
-                        <li>Procédure de sauvegarde</li>
-                        <li>Guide de prise en main de Nextcloud pour les utilisateurs</li>
-                    </ul>
-                </div>
-
-                <div class="mission-block">
-                    <h4>Compétences mobilisées</h4>
+                    <h3>Documents fournis</h3>
+                    <p>Cahier des charges du client.</p>
+                    <h3>Compétences mobilisées</h3>
                     <div class="tags">
                         <span class="tag">Veille technologique</span>
-                        <span class="tag">Déploiement Nextcloud</span>
-                        <span class="tag">Intégration LDAP</span>
-                        <span class="tag">Administration Linux (Fedora)</span>
+                        <span class="tag">Nextcloud</span>
+                        <span class="tag">LDAP</span>
+                        <span class="tag">Linux (Fedora)</span>
                         <span class="tag">Documentation technique</span>
                     </div>
-                </div>
-
-                <div class="grid-layout">
-                    <div class="points-negatifs">
-                        <b>Difficultés rencontrées</b>
+                </aside>
+                <div class="fiche-principal">
+                    <div class="fiche-detail">
+                        <h3>Besoins exprimés</h3>
                         <ul>
-                            <li>Trouver la combinaison de versions compatible entre Nextcloud et PHP, et installer l'ensemble des modules PHP nécessaires à son bon fonctionnement</li>
-                            <li>Mener le projet à terme dans un délai particulièrement serré</li>
+                            <li>Produire un document de référence réutilisable pour les AP suivants.</li>
+                            <li>Comparer plusieurs solutions de travail collaboratif du marché.</li>
+                            <li>Documenter techniquement la solution retenue.</li>
+                            <li>Justifier le choix final dans une note technique.</li>
                         </ul>
                     </div>
-                    <div class="points-positifs">
-                        <b>Apports</b>
-                        <ul>
-                            <li>Première prise en main de la distribution Fedora</li>
-                            <li>Expérience concrète du déploiement d'une plateforme collaborative de bout en bout</li>
-                        </ul>
+                    <div class="fiche-colonnes">
+                        <div class="fiche-detail">
+                            <h3>Tâches réalisées</h3>
+                            <ul>
+                                <li>Veille et étude des solutions de travail collaboratif existantes.</li>
+                                <li>Tableau comparatif selon les critères du cahier des charges.</li>
+                                <li>Déploiement de Nextcloud sur un serveur Fedora.</li>
+                                <li>Raccordement de Nextcloud à l'annuaire LDAP pour centraliser l'authentification.</li>
+                                <li>Paramétrage du stockage et du partage de fichiers.</li>
+                                <li>Rédaction de la documentation utilisateur et technique.</li>
+                            </ul>
+                        </div>
+                        <div class="fiche-detail">
+                            <h3>Livrables</h3>
+                            <ul>
+                                <li>Étude comparative des solutions.</li>
+                                <li>Dossier de documentation technique.</li>
+                                <li>Procédure d'installation de Nextcloud sous Fedora 44.</li>
+                                <li>Procédure de configuration de l'authentification LDAP.</li>
+                                <li>Procédure de sauvegarde.</li>
+                                <li>Guide de prise en main de Nextcloud pour les utilisateurs.</li>
+                            </ul>
+                        </div>
                     </div>
-                </div>
-
-                <div class="reflexion-personnelle">
-                    <b>Avis personnel :</b> ce projet m'a montré l'importance d'une phase de recherche approfondie avant toute installation. Bien identifier en amont les prérequis et les versions compatibles permet de gagner du temps et d'aboutir à une solution plus stable.
+                    <div class="bilan">
+                        <div class="bilan-difficultes">
+                            <h3>Difficultés</h3>
+                            <ul>
+                                <li>Trouver des versions de Nextcloud et de PHP compatibles, et installer tous les modules PHP nécessaires.</li>
+                                <li>Mener le projet à terme dans un délai particulièrement serré.</li>
+                            </ul>
+                        </div>
+                        <div class="bilan-acquis">
+                            <h3>Ce que j'ai appris</h3>
+                            <ul>
+                                <li>Première prise en main de la distribution Fedora.</li>
+                                <li>Déployer une plateforme collaborative de bout en bout.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <figure class="avis">
+                        <p>Ce projet m'a montré l'importance d'une phase de recherche approfondie avant toute installation. Bien identifier en amont les prérequis et les versions compatibles permet de gagner du temps et d'aboutir à une solution plus stable.</p>
+                        <figcaption>Mon avis personnel</figcaption>
+                    </figure>
                 </div>
             </div>
-        </div>
+        </article>
 
-        </section>
     </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><b>Maxence RANC</b> · BTS SIO option SISR · Alternant chez Axis Solutions</p>
+            <p class="footer-liens">
+                <a href="contact.html">Contact</a>
+                <a href="https://www.linkedin.com/in/maxence-ranc-b832492aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="cv.html">CV</a>
+            </p>
+            <p class="footer-copy">© <span id="annee">2026</span> Maxence RANC</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>

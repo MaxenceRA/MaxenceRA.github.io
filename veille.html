@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille technologique - La 6G</title>
+    <link rel="stylesheet" href="style.css">
+    <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="index.html"><span class="brand-nom">Maxence RANC</span><span class="brand-role">BTS SIO SISR · Alternant</span></a>
+        <button class="theme-toggle" type="button" aria-label="Passer en thème sombre" title="Changer de thème"><svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html">À propos</a></li>
+                <li><a href="formation.html">Formation</a></li>
+                <li class="dropdown">
+                    <a href="experience.html">Expériences professionnelles ▾</a>
+                    <ul class="dropdown-menu">
+                        <li class="has-submenu">
+                            <a href="experience.html">En formation ▸</a>
+                            <ul class="submenu">
+                                <li><a href="experience.html#alternance-axis">Alternance Axis Solutions</a></li>
+                                <li><a href="experience.html#stage-and3000">Stage AND3000</a></li>
+                                <li><a href="experience.html#stage-3eme">Stage de 3ème</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <a href="experience-hors.html">Hors formation ▸</a>
+                            <ul class="submenu">
+                                <li><a href="experience-hors.html#preparateur-commandes">Préparateur de commandes</a></li>
+                                <li><a href="experience-hors.html#agriculture">Agriculture</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li class="dropdown">
+                    <a href="projets.html">Projets ▾</a>
+                    <ul class="dropdown-menu">
+                        <li class="has-submenu">
+                            <a href="projets.html">1ère année BTS ▸</a>
+                            <ul class="submenu">
+                                <li><a href="projets.html#mission-cv">CV / Entretien</a></li>
+                                <li><a href="projets.html#mission-site">Site web vitrine</a></li>
+                                <li><a href="projets.html#mission-ao-pc">Appel d'offres PC</a></li>
+                                <li><a href="projets.html#mission-cablage">Câblage réseau</a></li>
+                                <li><a href="projets.html#mission-p2p">Réseau poste à poste</a></li>
+                                <li><a href="projets.html#mission-yumi">YUMI – Clé multiboot</a></li>
+                                <li><a href="projets.html#mission-brocker">Refonte Brocker'Info</a></li>
+                            </ul>
+                        </li>
+                        <li class="has-submenu">
+                            <a href="projets-annee2.html">2ème année BTS ▸</a>
+                            <ul class="submenu">
+                                <li><a href="projets-annee2.html#tp-admin-windows">Administration Windows</a></li>
+                                <li><a href="projets-annee2.html#tp-travail-collaboratif">Travail collaboratif</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="veille.html" class="active">Veille</a></li>
+                <li><a href="divers.html">Divers</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===== Introduction ===== -->
+        <section id="veille">
+            <h2>Veille technologique : la 6G</h2>
+            <p class="veille-sous-titre">Normalisation, premiers essais et préparation en France · Novembre 2026</p>
+
+            <p>
+                Pour ma veille technologique, j'ai choisi la <b>6G</b>, la sixième génération de réseau mobile. On en parle depuis plusieurs années, mais en 2026, elle est passée d'une idée lointaine à un <b>calendrier concret</b>. En tant que futur technicien réseau, c'est une technologie que je souhaite suivre de près, notamment pour la place qu'y prennent l'intelligence artificielle et les satellites.
+            </p>
+
+            <div>
+                <h3>Ma démarche de veille</h3>
+                <p>
+                    Pour suivre l'actualité, j'ai mis en place des <b>flux RSS en français</b> que je consulte avec l'agrégateur <b>Blogtrotr</b>. Je reçois ainsi automatiquement les nouveaux articles sur la 6G publiés par des sites spécialisés dans la tech et les télécoms, ce qui me permet de garder une vue à jour du sujet sans avoir à visiter chaque site.
+                </p>
+            </div>
+
+            <div class="veille-sommaire">
+                <a href="#veille-promesses"><span>01</span> Ce que promet la 6G</a>
+                <a href="#veille-norme"><span>02</span> Où en est la norme</a>
+                <a href="#veille-essais"><span>03</span> Les premiers essais</a>
+                <a href="#veille-france"><span>04</span> La France et le monde se préparent</a>
+                <a href="#veille-limites"><span>05</span> Les limites</a>
+            </div>
+        </section>
+
+        <!-- ===== 01 Promesses ===== -->
+        <section id="veille-promesses">
+            <h2>01 · Les promesses : plus qu'un réseau plus rapide</h2>
+            <p>
+                La 6G promet des performances bien supérieures à la 5G, mais sa vraie nouveauté n'est pas la vitesse : elle est pensée dès le départ avec l'intelligence artificielle intégrée au réseau, et ouverte aux satellites.
+            </p>
+            <div class="veille-grille">
+                <div class="veille-tuile"><b>Débit</b><p>Environ 10 fois plus rapide que la 5G</p></div>
+                <div class="veille-tuile"><b>Latence</b><p>Autour de 1 ms dans de bonnes conditions</p></div>
+                <div class="veille-tuile"><b>IA native</b><p>L'intelligence artificielle intégrée au réseau dès sa conception</p></div>
+                <div class="veille-tuile"><b>Satellites</b><p>Des réseaux non terrestres pour couvrir les zones sans antenne</p></div>
+                <div class="veille-tuile"><b>Sensing</b><p>Le réseau peut détecter son environnement, un peu comme un radar</p></div>
+                <div class="veille-tuile"><b>Sobriété</b><p>Moins d'énergie consommée par donnée transmise</p></div>
+            </div>
+            <p>
+                Parmi les usages envisagés, on trouve notamment la <b>chirurgie à distance</b> et les <b>jumeaux numériques</b>.
+            </p>
+        </section>
+
+        <!-- ===== 02 Normalisation ===== -->
+        <section id="veille-norme">
+            <h2>02 · La normalisation : un calendrier fixé depuis juin 2026</h2>
+            <p>
+                Les normes mobiles sont rédigées par le <b>3GPP</b>, un organisme qui regroupe les opérateurs et les équipementiers du monde entier. En juin 2026, à Singapour, le 3GPP a arrêté le calendrier de la <b>Release 21</b>, la première véritable norme 6G.
+            </p>
+            <ol class="veille-timeline">
+                <li><span class="date">2024</span><span>Début des études sur la 6G (Release 20)</span></li>
+                <li><span class="date">Mars 2027</span><span>Lancement officiel des travaux de la Release 21</span></li>
+                <li><span class="date">Sept. 2028</span><span>Gel de la couche physique (partie radio)</span></li>
+                <li><span class="date">Déc. 2028</span><span>Gel des protocoles</span></li>
+                <li><span class="date">Mars 2029</span><span>Gel final des spécifications</span></li>
+            </ol>
+            <p>
+                À noter : la 6G ne repart pas de zéro. Sa couche radio reprend en grande partie celle de la 5G, afin de rester compatible et de limiter les coûts pour les opérateurs.
+            </p>
+        </section>
+
+        <!-- ===== 03 Essais ===== -->
+        <section id="veille-essais">
+            <h2>03 · Les premiers essais : des tests réels avant même la norme</h2>
+            <p>Même si la norme n'est pas finalisée, les industriels ont déjà commencé à tester la 6G en conditions réelles.</p>
+            <div class="fiche-colonnes">
+                <div class="veille-carte">
+                    <h3>Février 2026 · Ericsson</h3>
+                    <p>Première session radio 6G « pré-standard » en conditions réelles, au Texas.</p>
+                </div>
+                <div class="veille-carte">
+                    <h3>Orange + Nokia</h3>
+                    <p>Tests sur la bande des 6 GHz, très convoitée pour la 6G : jusqu'à 1,6 Gbit/s sur 100 MHz (site d'Orange Gardens).</p>
+                </div>
+                <div class="veille-carte">
+                    <h3>Septembre 2026 · MasOrange + Ericsson</h3>
+                    <p>La branche espagnole d'Orange atteint, sur cette même bande des 6 GHz et avec des antennes avancées, jusqu'à 4 fois la capacité actuelle.</p>
+                </div>
+                <div class="veille-carte">
+                    <h3>Mars 2026 · Nvidia (MWC)</h3>
+                    <p>Lancement de l'alliance AI-RAN pour intégrer l'IA dans le réseau radio, avec Nokia, Ericsson, Deutsche Telekom…</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 04 France et monde ===== -->
+        <section id="veille-france">
+            <h2>04 · La France et le monde se préparent</h2>
+
+            <h3>En France : une préparation sur trois fronts</h3>
+            <div class="veille-grille veille-grille-3">
+                <div class="veille-tuile">
+                    <span class="veille-etiquette">Recherche</span>
+                    <b>France 6G</b>
+                    <p>Plateforme confiée à l'Institut Mines-Télécom, dans le programme « Réseaux du futur » de France 2030.</p>
+                </div>
+                <div class="veille-tuile">
+                    <span class="veille-etiquette">Industrie</span>
+                    <b>Appel à projets</b>
+                    <p>Lancé en juillet 2026 et piloté par Bpifrance : au moins 1 M€ par projet, pour que la France pèse dans la norme.</p>
+                </div>
+                <div class="veille-tuile">
+                    <span class="veille-etiquette">Fréquences</span>
+                    <b>Arcep</b>
+                    <p>Deux consultations (octobre 2025 et juillet 2026) pour préparer la réattribution des licences, qui expirent entre 2030 et 2035.</p>
+                </div>
+            </div>
+            <p>
+                Ce sont ces fréquences qui porteront réellement la 6G en France : c'est donc là que tout va se jouer.
+            </p>
+
+            <h3>Dans le monde : qui lancera la 6G en premier ?</h3>
+            <ol class="veille-timeline">
+                <li><span class="date">2028</span><span><b>Corée du Sud</b> : objectif officiel d'un premier service 6G, deux ans avant le plan initial</span></li>
+                <li><span class="date">Fin 2029</span><span><b>États-Unis et Corée</b> : premières connexions commerciales prévues par Juniper Research</span></li>
+                <li><span class="date">2030</span><span><b>Chine et Japon</b> : la Chine devrait avoir le plus grand parc 6G, le Japon vise un lancement commercial</span></li>
+            </ol>
+            <p>L'Europe devrait plutôt arriver dans un second temps.</p>
+        </section>
+
+        <!-- ===== 05 Limites ===== -->
+        <section id="veille-limites">
+            <h2>05 · Les limites : une 6G qui doit encore prouver son intérêt</h2>
+            <div class="veille-grille veille-limites">
+                <div class="veille-tuile tuile-limite"><b>Coût</b><p>Les opérateurs n'ont pas encore fini de rentabiliser la 5G.</p></div>
+                <div class="veille-tuile tuile-limite"><b>Matériel</b><p>Le calcul sur GPU dans le réseau radio imposerait du nouvel équipement.</p></div>
+                <div class="veille-tuile tuile-limite"><b>Usages</b><p>La question reste ouverte. Chez Orange, on s'interroge : « Nos clients ont-ils vraiment besoin d'une nouvelle G ? »</p></div>
+                <div class="veille-tuile tuile-limite"><b>Terminaux</b><p>Aucun smartphone vendu en 2026 n'est compatible 6G.</p></div>
+            </div>
+        </section>
+
+        <!-- ===== Conclusion ===== -->
+        <section id="veille-conclusion">
+            <h2>À retenir</h2>
+            <div class="veille-grille veille-grille-3">
+                <div class="veille-tuile"><b>La norme</b><p>Finalisée entre fin 2028 et mars 2029 par le 3GPP.</p></div>
+                <div class="veille-tuile"><b>Les réseaux</b><p>Premiers lancements fin 2029 – 2030, en Asie et aux États-Unis.</p></div>
+                <div class="veille-tuile"><b>En France</b><p>Tout se joue sur les fréquences, réattribuées d'ici 2030-2035.</p></div>
+            </div>
+            <figure class="avis">
+                <p>La 6G n'arrivera pas avant plusieurs années, mais les décisions se prennent dès aujourd'hui. Pour un futur technicien réseau, c'est une technologie à suivre, en particulier pour l'intégration de l'IA au cœur du réseau et l'apport des satellites.</p>
+                <figcaption>Mon avis personnel</figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><b>Maxence RANC</b> · BTS SIO option SISR · Alternant chez Axis Solutions</p>
+            <p class="footer-liens">
+                <a href="contact.html">Contact</a>
+                <a href="https://www.linkedin.com/in/maxence-ranc-b832492aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="cv.html">CV</a>
+            </p>
+            <p class="footer-copy">© <span id="annee">2026</span> Maxence RANC</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

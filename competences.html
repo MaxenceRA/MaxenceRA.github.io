@@ -5,12 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Compétences</title>
     <link rel="stylesheet" href="style.css">
+    <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
 
 <body>
 
     <header>
-        <h1>RANC Maxence - Étudiant BTS Services Informatiques aux Organisations</h1>
+        <a class="brand" href="index.html"><span class="brand-nom">Maxence RANC</span><span class="brand-role">BTS SIO SISR · Alternant</span></a>
+        <button class="theme-toggle" type="button" aria-label="Passer en thème sombre" title="Changer de thème"><svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg></button>
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
 
         <nav id="menu">
             <ul>
@@ -61,6 +64,7 @@
                         </li>
                     </ul>
                 </li>
+                <li><a href="veille.html">Veille</a></li>
                 <li><a href="divers.html">Divers</a></li>
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -68,117 +72,107 @@
         </nav>
 
     </header>
-    <section id="mes-competences">
-        <h2>Mes compétences</h2>
+        <main class="projets-page">
 
-        <!-- ===== Systèmes & Réseaux ===== -->
-        <div class="competence-card">
-          <div class="card-inner">
-            <div class="card-left">
-              <div class="competence-header">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="55" height="55">
-                  <rect x="4" y="8" width="56" height="14" rx="3" fill="rgb(61,60,73)"/>
-                  <rect x="4" y="26" width="56" height="14" rx="3" fill="rgb(61,60,73)" opacity="0.75"/>
-                  <rect x="4" y="44" width="56" height="14" rx="3" fill="rgb(61,60,73)" opacity="0.5"/>
-                  <circle cx="52" cy="15" r="3" fill="#2ecc71"/>
-                  <circle cx="52" cy="33" r="3" fill="#2ecc71"/>
-                  <circle cx="52" cy="51" r="3" fill="#e74c3c"/>
-                </svg>
-                <h3>Systèmes &amp; Réseaux</h3>
-              </div>
-              <ul>
-                <li>Windows Server</li>
-                <li>Linux (Debian, Ubuntu)</li>
-                <li>Active Directory</li>
-                <li>DHCP et DNS</li>
-                <li>Configuration de switchs et routeurs</li>
-                <li>Gestion des VLANs et routage réseau</li>
-              </ul>
-            </div>
-            <div class="card-right">
-              <img src="windows_server.png" alt="Windows Server" title="Windows Server">
-            </div>
-          </div>
+        <h1 class="page-titre">Mes compétences</h1>
+
+        <div class="competences-grille" id="mes-competences">
+
+            <!-- ===== Systèmes & Réseaux ===== -->
+            <article class="fiche fiche-bloc">
+                <div class="competence-tete">
+                    <svg viewBox="0 0 64 64" aria-hidden="true">
+                        <rect x="4" y="8" width="56" height="14" rx="3" fill="currentColor"/>
+                        <rect x="4" y="26" width="56" height="14" rx="3" fill="currentColor" opacity="0.7"/>
+                        <rect x="4" y="44" width="56" height="14" rx="3" fill="currentColor" opacity="0.45"/>
+                        <circle cx="52" cy="15" r="3" fill="#2ecc71"/>
+                        <circle cx="52" cy="33" r="3" fill="#2ecc71"/>
+                        <circle cx="52" cy="51" r="3" fill="#e74c3c"/>
+                    </svg>
+                    <h2>Systèmes et réseaux</h2>
+                </div>
+                <ul>
+                    <li>Windows Server</li>
+                    <li>Linux (Debian, Ubuntu)</li>
+                    <li>Active Directory</li>
+                    <li>DHCP et DNS</li>
+                    <li>Configuration de switchs et routeurs</li>
+                    <li>Gestion des VLAN et routage réseau</li>
+                </ul>
+                <div class="competence-logo"><img loading="lazy" src="windows_server.png" alt="Logo Windows Server"></div>
+            </article>
+
+            <!-- ===== Infrastructure IT ===== -->
+            <article class="fiche fiche-bloc">
+                <div class="competence-tete">
+                    <svg viewBox="0 0 64 64" aria-hidden="true">
+                        <rect x="8" y="18" width="48" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
+                        <rect x="14" y="24" width="16" height="12" rx="2" fill="currentColor" opacity="0.6"/>
+                        <rect x="34" y="24" width="12" height="5" rx="2" fill="currentColor" opacity="0.4"/>
+                        <rect x="34" y="32" width="12" height="5" rx="2" fill="currentColor" opacity="0.4"/>
+                        <line x1="32" y1="48" x2="32" y2="56" stroke="currentColor" stroke-width="3"/>
+                        <line x1="20" y1="56" x2="44" y2="56" stroke="currentColor" stroke-width="3"/>
+                    </svg>
+                    <h2>Infrastructure IT</h2>
+                </div>
+                <ul>
+                    <li>Virtualisation (VMware ESXi, Hyper-V, Proxmox)</li>
+                    <li>Supervision réseau avec Nagios</li>
+                    <li>Conteneurisation et déploiement de services (Docker, Podman)</li>
+                </ul>
+                <div class="competence-logo"><img loading="lazy" src="proxmox.png" alt="Logo Proxmox"></div>
+            </article>
+
+            <!-- ===== Cybersécurité ===== -->
+            <article class="fiche fiche-bloc">
+                <div class="competence-tete">
+                    <svg viewBox="0 0 64 64" aria-hidden="true">
+                        <path d="M32 4 L54 14 L54 32 C54 45 43 56 32 60 C21 56 10 45 10 32 L10 14 Z" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.5"/>
+                        <path d="M32 14 L46 20 L46 32 C46 40 39 47 32 50 C25 47 18 40 18 32 L18 20 Z" fill="currentColor" opacity="0.6"/>
+                        <path d="M26 32 L30 36 L38 27" fill="none" style="stroke: var(--card-bg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <h2>Cybersécurité</h2>
+                </div>
+                <ul>
+                    <li>Sécurité réseau et configuration de pare-feu</li>
+                    <li>Analyse de vulnérabilités</li>
+                    <li>Bonnes pratiques de sécurisation des systèmes</li>
+                </ul>
+                <div class="competence-logo"><img loading="lazy" src="stormshield.png" alt="Logo Stormshield"></div>
+            </article>
+
+            <!-- ===== Support & Maintenance ===== -->
+            <article class="fiche fiche-bloc">
+                <div class="competence-tete">
+                    <svg viewBox="0 0 64 64" aria-hidden="true">
+                        <path d="M20 20 C20 12 44 12 44 20 L44 30 C44 38 38 42 32 44 C26 42 20 38 20 30 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="32" cy="26" r="7" fill="currentColor" opacity="0.75"/>
+                        <path d="M14 54 C14 44 50 44 50 54" fill="currentColor" opacity="0.5"/>
+                    </svg>
+                    <h2>Support et maintenance</h2>
+                </div>
+                <ul>
+                    <li>Assistance aux utilisateurs</li>
+                    <li>Dépannage matériel et logiciel</li>
+                    <li>Documentation technique</li>
+                    <li>Gestion des incidents et amélioration continue</li>
+                </ul>
+                <div class="competence-logo"><img loading="lazy" src="tools_icon.png" alt="Icône clé à molette et tournevis"></div>
+            </article>
+
         </div>
-
-        <!-- ===== Infrastructure IT ===== -->
-        <div class="competence-card">
-          <div class="card-inner">
-            <div class="card-left">
-              <div class="competence-header">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="55" height="55">
-                  <rect x="8" y="18" width="48" height="30" rx="4" fill="none" stroke="rgb(61,60,73)" stroke-width="3"/>
-                  <rect x="14" y="24" width="16" height="12" rx="2" fill="rgb(61,60,73)" opacity="0.6"/>
-                  <rect x="34" y="24" width="12" height="5" rx="2" fill="rgb(61,60,73)" opacity="0.4"/>
-                  <rect x="34" y="32" width="12" height="5" rx="2" fill="rgb(61,60,73)" opacity="0.4"/>
-                  <line x1="32" y1="48" x2="32" y2="56" stroke="rgb(61,60,73)" stroke-width="3"/>
-                  <line x1="20" y1="56" x2="44" y2="56" stroke="rgb(61,60,73)" stroke-width="3"/>
-                </svg>
-                <h3>Infrastructure IT</h3>
-              </div>
-              <ul>
-                <li>Virtualisation (VMware ESXi, Hyper-V, Proxmox)</li>
-                <li>Supervision réseau avec Nagios</li>
-                <li>Conteneurisation et déploiement de services (Docker, Podman)</li>
-              </ul>
-            </div>
-            <div class="card-right">
-              <img
-                src="proxmox.png" alt="Proxmox" title="Proxmox">
-            </div>
-          </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><b>Maxence RANC</b> · BTS SIO option SISR · Alternant chez Axis Solutions</p>
+            <p class="footer-liens">
+                <a href="contact.html">Contact</a>
+                <a href="https://www.linkedin.com/in/maxence-ranc-b832492aa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="cv.html">CV</a>
+            </p>
+            <p class="footer-copy">© <span id="annee">2026</span> Maxence RANC</p>
         </div>
-
-        <!-- ===== Cybersécurité ===== -->
-        <div class="competence-card">
-          <div class="card-inner">
-            <div class="card-left">
-              <div class="competence-header">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="55" height="55">
-                  <path d="M32 4 L54 14 L54 32 C54 45 43 56 32 60 C21 56 10 45 10 32 L10 14 Z" fill="rgb(61,60,73)" opacity="0.15" stroke="rgb(61,60,73)" stroke-width="2.5"/>
-                  <path d="M32 14 L46 20 L46 32 C46 40 39 47 32 50 C25 47 18 40 18 32 L18 20 Z" fill="rgb(61,60,73)" opacity="0.5"/>
-                  <line x1="26" y1="32" x2="30" y2="36" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
-                  <line x1="30" y1="36" x2="38" y2="27" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
-                </svg>
-                <h3>Cybersécurité</h3>
-              </div>
-              <ul>
-                <li>Sécurité réseau et configuration de pare-feu</li>
-                <li>Analyse de vulnérabilités</li>
-                <li>Bonnes pratiques de sécurisation des systèmes</li>
-              </ul>
-            </div>
-            <div class="card-right">
-              <img src="stormshield.png" alt="Stormshield" title="Stormshield">
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== Support & Maintenance ===== -->
-        <div class="competence-card">
-          <div class="card-inner">
-            <div class="card-left">
-              <div class="competence-header">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="55" height="55">
-                  <path d="M20 20 C20 12 44 12 44 20 L44 30 C44 38 38 42 32 44 C26 42 20 38 20 30 Z" fill="rgb(61,60,73)" opacity="0.2" stroke="rgb(61,60,73)" stroke-width="2"/>
-                  <circle cx="32" cy="26" r="7" fill="rgb(61,60,73)" opacity="0.7"/>
-                  <path d="M14 54 C14 44 50 44 50 54" fill="rgb(61,60,73)" opacity="0.5"/>
-                </svg>
-                <h3>Support &amp; Maintenance</h3>
-              </div>
-              <ul>
-                <li>Assistance aux utilisateurs</li>
-                <li>Dépannage matériel et logiciel</li>
-                <li>Documentation technique</li>
-                <li>Gestion des incidents et amélioration continue</li>
-              </ul>
-            </div>
-            <div class="card-right">
-              <img src="tools_icon.png" alt="Clé à molette et tournevis" title="Support & Maintenance">
-            </div>
-          </div>
-        </div>
-
-    </section>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
