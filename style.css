@@ -1656,3 +1656,19 @@ footer {
   section { padding: 22px 20px; }
   .bilan > div + div { border-left: none; border-top: 1px solid var(--border); }
 }
+
+/* =============================================
+   PIED DE PAGE COLLÉ EN BAS (pages courtes)
+   ============================================= */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+body > header,
+body > footer { flex-shrink: 0; }
+body > main,
+body > section { width: 100%; }
+body > .site-footer { margin-top: auto; }
+body > section:last-of-type { margin-bottom: 4em; }
+body > main:last-of-type { margin-bottom: 2em; }
